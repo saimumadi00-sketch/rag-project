@@ -1,0 +1,10 @@
+# Python 3.14. Install CPU-only PyTorch FIRST (~200 MB instead of ~2.5 GB for CUDA):
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+# then:  pip install -r requirements.txt
+torch==2.15.0
+sentence-transformers==6.3.0
+transformers==5.25.0
+faiss-cpu==1.16.0
+numpy==2.5.5
+pypdf==7.2.0
+pytest==9.2.0
